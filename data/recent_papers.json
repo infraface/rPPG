@@ -1,8 +1,13 @@
 {
-  "updated_at": "2026-11-20T16:26:18.832927Z",
+  "updated_at": "2026-11-27T17:40:32.164964Z",
   "window_days": 90,
-  "paper_count": 34,
+  "paper_count": 37,
   "weeks": [
+    {
+      "week_end": "2026-11-27",
+      "week_start": "2026-11-20",
+      "paper_count": 5
+    },
     {
       "week_end": "2026-11-20",
       "week_start": "2026-11-13",
@@ -62,14 +67,140 @@
       "week_end": "2026-09-04",
       "week_start": "2026-08-28",
       "paper_count": 3
-    },
-    {
-      "week_end": "2026-08-28",
-      "week_start": "2026-08-21",
-      "paper_count": 2
     }
   ],
   "papers": [
+    {
+      "id": "2611.29330",
+      "title": "SKIA: Spatial-Knowledge Informed Attention for Robust Remote Photoplethysmography under Lower-Face Motion Artifacts",
+      "abstract": "Remote photoplethysmography (rPPG) enables contactless physiological monitoring from facial videos, but facial motion, particularly mouth and jaw movements during cognitive and communicative tasks, can severely degrade signal reconstruction. We present SKIA, a lightweight, mask-guided framework that suppresses motion-prone lower-face regions while preserving physiological cues from the forehead and cheeks. Using the UBFC-rPPG benchmark, we first investigate static lower-face suppression in the classical CHROM pipeline. Static masking improves waveform Pearson correlation from 0.3507 to 0.4166 (p < 0.001) and reduces heart-rate mean absolute error (MAE) from 33.50 to 23.44 bpm. Building on this finding, we introduce SKIA-Net, a compact spatiotemporal architecture that combines raw facial frames, statically masked representations, and temporal motion differences to reconstruct blood volume pulse (BVP) waveforms. The full model achieves a Pearson correlation of 0.7522 and a heart-rate MAE of 3.73 bpm on UBFC-rPPG, outperforming single-stream variants. Ablation studies show that the static mask provides complementary information to raw appearance and that static anatomical priors outperform the tested dynamic optical-flow-based masking strategy. These results suggest that spatially informed, temporally stable masking can improve motion-robust rPPG estimation. Code: https://github.com/lee-vtruong/SKIA-rPPG",
+      "authors": [
+        "Van-Truong Le",
+        "Viet-Tham Huynh",
+        "Minh-Triet Tran"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-11-22",
+      "url": "https://arxiv.org/abs/2611.29330",
+      "pdf_url": "https://arxiv.org/pdf/2611.29330",
+      "relevance_score": 63,
+      "relevance_tier": "core",
+      "matched_keywords": [
+        "rppg",
+        "remote photoplethysmography",
+        "photoplethysmography",
+        "ppg",
+        "blood volume pulse",
+        "bvp",
+        "facial video",
+        "motion artifact"
+      ]
+    },
+    {
+      "id": "2611.28185",
+      "title": "SAMA: Training-Free Consensus Ridge Tracking for Camera-Based Heart Rate on Five Public Datasets",
+      "abstract": "Remote photoplethysmography (rPPG) is usually benchmarked by one heart rate per video, a figure that hides the short windows in which a tele-consultation would actually read the pulse. We present SAMA, a training-free estimator that (i) forms a quality-weighted consensus of POS and CHROM chrominance spectra, (ii) discounts frequencies occupied by pulse-free references derived from the same frames (frame motion, skin-mask geometry and background brightness), (iii) follows the heart rate through time with a Viterbi ridge under a random-walk prior, and (iv) returns a track-filtered, amplitude-normalised waveform with a per-window confidence. No parameter is learned and no dataset-specific tuning is used. On 218 recordings from 111 participants in five public datasets (UBFC-rPPG, PURE, SUMS, M3PD and a two-participant subset of MMPD), all processed with the same fixed face box and scored with a re-implementation of the rPPG-Toolbox protocol, SAMA has the lowest mean absolute error (MAE) averaged over datasets at every protocol level: 4.40 against 5.13,bpm for POS per video, 4.80 against 5.43 on 30,s windows and 5.05 against 6.59 on 10,s windows. Pooled over participants, the bootstrap interval of its paired difference from POS excludes zero on 30,s and 10,s windows (Wilcoxon p=0.11 and 0.004) but not per video, and it does not beat POS on SUMS per video or on the MMPD subset. Withholding the 20\\% least confident windows lowers the pooled 10,s error from 4.06 to 2.33,bpm. We also show that the per-video protocol has a floor of 1.2--1.6,bpm on datasets where heart rate drifts, and that skin tone cannot be recovered from uncalibrated video, which motivates the instrumented, skin-tone-stratified collection we propose for the Indian population. The method does not surpass the best published neural networks on UBFC-rPPG; we report where it stands against them without re-running them.",
+      "authors": [
+        "Sudhakar Mishra"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "date": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28185",
+      "pdf_url": "https://arxiv.org/pdf/2611.28185",
+      "relevance_score": 57,
+      "relevance_tier": "core",
+      "matched_keywords": [
+        "rppg",
+        "remote photoplethysmography",
+        "camera-based heart rate",
+        "photoplethysmography",
+        "ppg"
+      ]
+    },
+    {
+      "id": "2611.28366",
+      "title": "Cross-Site Transformers Are Robust Heart Rate Estimators",
+      "abstract": "Single-site heart-rate estimation from photoplethysmography (PPG) degrades sharply under real-world motion. Multi-site PPG provides a natural solution, but existing models fuse sites as generic sensor channels rather than exploiting their hemodynamic structure: each heartbeat propagates along the arterial tree, appearing across body sites as delayed and transformed copies of the same cardiac event. We propose the Cross-Site Transformer, which introduces a hemodynamically informed inductive bias by restricting multi-sensor fusion to cross-attention between PPG sites. On WildPPG, the largest in-the-wild benchmark available, our model establishes a new single-model state of the art, reducing error by 21% over the previous best and 35% over the best prior transformer. The same cross-site restriction makes the trained network directly auditable. Because each cross-attention head lies on one directed pathway between sites, causal resample ablation can isolate and test each direction of information flow. Ablating the chest-to-wrist pathway doubles error, whereas the reverse costs far less. Encoding hemodynamic structure into attention routing thus improves real-world sensing robustness and enables rigorous auditing of multi-sensor fusion.",
+      "authors": [
+        "Mason Kadem",
+        "Rong Zheng"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "date": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28366",
+      "pdf_url": "https://arxiv.org/pdf/2611.28366",
+      "relevance_score": 18,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "photoplethysmography",
+        "ppg",
+        "cardiac"
+      ]
+    },
+    {
+      "id": "2611.27206",
+      "title": "LingSante-Pulse: Unified Physiological Pretraining through Random-Feature Prediction and Cross-Modal Alignment",
+      "abstract": "Clinical monitoring and wearable devices capture complementary physiological signals, but their partially overlapping modality coverage makes within-signal information and cross-modal relationships difficult to exploit jointly. We introduce LingSante-Pulse, a unified, general-purpose and flexible physiological representation framework that learns from these heterogeneous recordings. A shared, signal-conditioned encoder processes each physical channel independently and supports different numbers and combinations of signals for multimodal assessment and single-sensor inference. Pairwise cross-modal alignment, structured random-feature prediction (RFP) and masked waveform reconstruction jointly learn physiological relationships and preserve informative within-signal structure. Across 38 general physiological task configurations spanning PPG, ECG, EEG and EMG, the frozen encoder achieves the best dataset-balanced mean rank in each domain. In sleep assessment, multimodal staging on the HMC dataset and EEG-only staging on the Sleep-EDF dataset reach Macro-F1 scores of 0.7784 and 0.7941, respectively, while single-lead ECG apnea screening achieves an AUROC of 0.9183. Controlled experiments show that function prediction and waveform reconstruction provide complementary supervision for retaining temporal and rhythmic information. Representations learned under continually refreshed random supervision generalize to unseen teacher realizations, and correct auxiliary modality correspondence improves respiration-only representations. These results demonstrate that a single encoder can learn reusable physiological features across signal types, prediction targets and sensor configurations from partially overlapping recordings.",
+      "authors": [
+        "Linxiao Yang",
+        "Wenwei Wang",
+        "Tian Zhou",
+        "Bingqing Peng",
+        "Zihao Zhang",
+        "Zuyi Zhu",
+        "Jinjie Gu",
+        "Liang Sun"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "date": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.27206",
+      "pdf_url": "https://arxiv.org/pdf/2611.27206",
+      "relevance_score": 15,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "ppg",
+        "physiological signal",
+        "wearable"
+      ]
+    },
+    {
+      "id": "2611.28275",
+      "title": "eSPG: The Unreasonable Effectiveness of Event Speckle Plethysmography",
+      "abstract": "Non-contact measurement of vital signs such as heart rate (HR) is valuable for patient monitoring and rescue operations. However, existing methods struggle with ambient illumination and motion, and have been demonstrated only at distances of tens of meters. Here we introduce event speckle plethysmography (eSPG), which illuminates a body part with a low-power (0.5-5 mW) laser and captures the resulting dynamic speckle pattern using an event camera. Event cameras, with their high dynamic range, temporal resolution, and sensitivity to intensity changes, are well-suited to capturing rapid speckle fluctuations that encode the physiological signal, even under challenging illumination and imaging conditions. We demonstrate HR estimation at 1 km with a mean absolute error of 5 beats per minute, and 90% of estimates satisfy an AAMI-defined HR estimation criterion. This distance exceeds previous remote plethysmography demonstrations by an order of magnitude and previous speckle plethysmography demonstrations by over three orders of magnitude. We also study and characterize robustness to motion and ambient illumination. Our theoretical analysis and experimental results demonstrate that resolving dynamic speckle fluctuations enables accurate heart rate estimation even at kilometer-scale distances, establishing a new direction toward robust, non-contact physiological monitoring.",
+      "authors": [
+        "Aniket Dashpute",
+        "Anirudh Bindiganavale Harish",
+        "Bhargav Ghanekar",
+        "Alankar Kotwal",
+        "Andrew Negrut",
+        "Syna Gupta",
+        "Pablo A. Valdes",
+        "Ashok Veeraraghavan"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-11-20",
+      "url": "https://arxiv.org/abs/2611.28275",
+      "pdf_url": "https://arxiv.org/pdf/2611.28275",
+      "relevance_score": 12,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "heart rate estimation",
+        "physiological signal"
+      ]
+    },
     {
       "id": "2611.26367",
       "title": "Contactless Estimation of Respiratory Frequency Using 3D-CNN on Thermal Images",
@@ -960,60 +1091,6 @@
         "photoplethysmography",
         "ppg",
         "facial video"
-      ]
-    },
-    {
-      "id": "2608.27392",
-      "title": "Property-Specific Recoverability from Contact PPG to Camera rPPG under Heterogeneous Observation Conditions",
-      "abstract": "Camera-derived remote photoplethysmography (rPPG) is commonly validated through endpoint accuracy, but endpoint performance does not establish whether other physiological properties of source contact photoplethysmography (PPG) remain preserved recording by recording. We evaluated property-specific PPG-to-rPPG recoverability on 655 recordings from the Multi-Domain Mobile Video Physiology Dataset using CHROM as a fixed camera-rPPG observation pathway. The pathway reproduced the published CHROM correlation regime, with heart-rate MAE of 15.26 bpm and Pearson correlation of 0.0801. Matched-versus-shuffled validation revealed modest recording-specific autocorrelation correspondence, while spectral and recurrence-rate measures showed little matched discrimination. Maximal Lyapunov exponents showed essentially no recording-specific PPG-to-rPPG correspondence, with correlation of 0.0231 and permutation p-value of 0.5584, despite population-level overlap. Endpoint discrepancy exhibited Fitzpatrick-associated heterogeneity after adjustment for lighting and motion, including a Fitzpatrick VI versus III contrast of 9.32 bpm, while dynamical discrepancy showed no corresponding gradient. Aggregate RGB signal-to-noise ratio did not materially account for the endpoint contrast. In subject-held-out analysis, adding motion and lighting consistently reduced MAE across linear, ridge, and random-forest learners relative to rPPG-HR-only calibration, with reductions up to 13.32 percent. These findings show that recoverability is property-specific: physiological properties differ in recording-specific preservation and dependence on observation conditions, and population-level plausibility does not establish preservation of individual recordings.",
-      "authors": [
-        "Timothy Oladunni",
-        "Farouk Ganiyu-Adewumi"
-      ],
-      "categories": [
-        "eess.SP",
-        "cs.AI"
-      ],
-      "date": "2026-08-27",
-      "url": "https://arxiv.org/abs/2608.27392",
-      "pdf_url": "https://arxiv.org/pdf/2608.27392",
-      "relevance_score": 42,
-      "relevance_tier": "core",
-      "matched_keywords": [
-        "rppg",
-        "remote photoplethysmography",
-        "photoplethysmography",
-        "ppg"
-      ]
-    },
-    {
-      "id": "2608.24436",
-      "title": "Evaluating Deep Multivariate Imputation Models on Wearable Device Data",
-      "abstract": "Wearable device data enables continuous health monitoring, but suffers from structured missingness: features sharing a physical sensor drop out together. Deep imputation methods such as BRITS and SAITS have seen limited evaluation on multimodal physiological data under realistic missingness, and existing benchmarks use random-point holdout protocols that incorrectly assume missingness is independent across features and time. Using data from a person with epilepsy recorded on a Garmin smartwatch, we develop an evaluation protocol that mines contiguous missing-run templates from training data, stratifies them by per-feature gap-length quantiles, and injects them as block masks with preserved co-missingness structure. A matched training protocol exposing models to the same missingness distribution reduces BRITS's severe-gap MAE by 43%, demonstrating the potential benefit of the proposed evaluation and training protocol within this single-participant dataset. We further extend BRITS with time-of-day encoding and a circadian harmonic channel. No single model dominates: linear interpolation is optimal for slow-moving features over short gaps; extended BRITS achieves lower MAE on dynamic cardiac features in moderate and severe gaps; and SAITS better preserves the ground-truth distribution by Jensen-Shannon distance despite higher MAE. Ultimately, model rankings strongly depend on evaluation designs. By exposing how traditional evaluation methods obscure true model capabilities, our transferable protocol establishes critical steps towards developing better imputation strategies for future multi-sensor wearable datasets.",
-      "authors": [
-        "Skye Goodman",
-        "Roussel Desmond Nzoyem",
-        "Leandro Junges",
-        "Peter Kissack",
-        "Yasser Qureshi",
-        "Amberly Brigden",
-        "Jeff Clark",
-        "Nawid Keshtmand"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "q-bio.QM"
-      ],
-      "date": "2026-08-25",
-      "url": "https://arxiv.org/abs/2608.24436",
-      "pdf_url": "https://arxiv.org/pdf/2608.24436",
-      "relevance_score": 12,
-      "relevance_tier": "medium",
-      "matched_keywords": [
-        "cardiac",
-        "health monitoring",
-        "wearable"
       ]
     }
   ]
