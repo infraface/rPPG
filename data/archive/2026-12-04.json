@@ -1,0 +1,98 @@
+{
+  "week_start": "2026-11-27",
+  "week_end": "2026-12-04",
+  "updated_at": "2026-12-04T16:27:56.334981Z",
+  "paper_count": 3,
+  "papers": [
+    {
+      "id": "2612.00063",
+      "title": "Fail-Visible Real-Time Heart Rate From Facial Video: A Backbone-Agnostic Reliability Layer, Cross-Backbone Fusion and Cross-Fitted Distillation",
+      "abstract": "Remote photoplethysmography loses accuracy under head rotation, and most methods leave unreliable estimates unmarked. To make estimates fail-visible, a causal reliability layer filters any network's heart-rate posterior with a forward hidden Markov model whose emissions are tempered by a reliability signal, so weak evidence defers to the temporal prior. Every estimate carries a three-state flag. We apply the layer to a 75,000-parameter patch network and to RhythmFormer, a 3.3-million-parameter transformer, fuse both within it and distill patch-network pools into single networks with cross-fitted teachers. After design by cross-validation on 143 participants of the three-camera MCD-rPPG dataset, one-shot tests followed on 118 further participants and, after retraining on all 261 non-reserved ones, on 339 withheld from the outset. On the primary endpoint (head-turned views, reference rate 60 to below 100 beats per minute), the fused system's person-averaged mean absolute error was 1.92 bpm, against 10.87 bpm for training-free CHROM. All eight pre-specified comparisons were significant in both tests after Holm correction. The layer reduced RhythmFormer's primary error by 0.61 bpm, and fusion by another 0.17 bpm. One distilled network, at about 17 ms per update, outperformed an undistilled one by 0.18 bpm. Unflagged errors above 20 bpm affected 0.56% of the fused system's windows. The layer improved both networks and flagged most large errors as they occurred, but the final test covered only adults aged 18 to 29, 81% of them women. Fail-visible estimates could make contactless monitoring safer, pending validation in broader populations.",
+      "authors": [
+        "Chris Twombly"
+      ],
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "date": "2026-11-30",
+      "url": "https://arxiv.org/abs/2612.00063",
+      "pdf_url": "https://arxiv.org/pdf/2612.00063",
+      "relevance_score": 48,
+      "relevance_tier": "core",
+      "matched_keywords": [
+        "rppg",
+        "remote photoplethysmography",
+        "photoplethysmography",
+        "ppg",
+        "facial video"
+      ]
+    },
+    {
+      "id": "2611.38112",
+      "title": "Towards Scalable Image Guidance: Multimodal AI for Real-Time Motion Estimation Combining X-Ray and Physiological Signals",
+      "abstract": "Real-time image-guided radiotherapy using specialized MRI-Linac systems has demonstrated approximately 50% reductions in treatment-related toxicity. However, high costs limit adoption, despite 70% of radiotherapy centers wanting real-time image guidance. We propose a scalable and resource-efficient solution integrating multimodal signals from standard X-ray-based radiotherapy and interventional imaging equipment, enabling real-time image guidance without specialized hardware. We developed the Spatial and Physiological Adaptive Relevance Network (SPAR-Net), which combines a pretrained RAD-DINO encoder for extracting anatomical features from X-ray images with a Mamba-based encoder for modeling temporal dependencies in physiological signals, including ECG and respiratory signals. To enable motion-aware fusion, we introduce a Masked Physiology-Guided Spatial Relevance Unit (MPSRU) and a Channel Relevance Unit (CRU). The MPSRU combines training-only random image feature masking with cross-attention to identify regions associated with physiological motion, while the CRU regulates physiological contributions across feature channels. Together, these units enable selective physiological guidance while preserving image-derived anatomical information under imaging distribution shifts. The framework is evaluated on cardiac, lung and liver tumor segmentation tasks involving complex motion patterns and imaging conditions. SPAR-Net demonstrated competitive performance across segmentation metrics, with the greatest improvements in HD95. Mean HD95 values were 8.7, 2.7 and 3.2 mm for the three sites, representing reductions of 40%, 10% and 6%, respectively, compared with the strongest competing methods. These results demonstrate that by leveraging routinely available imaging and physiological data, SPAR-Net offers a promising approach toward accessible, resource-efficient real-time image guidance.",
+      "authors": [
+        "Chuhan Wang",
+        "Zhuang Xiong",
+        "Mark Gardner",
+        "Gregory Willson",
+        "Brett Clark",
+        "Frances Kan",
+        "Vicky Chin",
+        "Trevor Moodie",
+        "Tim Wang",
+        "Jeffrey Barber",
+        "Tony Barry",
+        "Eric Hau",
+        "Xingzhou Liu",
+        "Poornima Balaji",
+        "Pierre Qian",
+        "Vu Toan Tran",
+        "Juntang Lu",
+        "Saurabh Kumar",
+        "Jeremy Booth",
+        "Ricky O'Brien"
+      ],
+      "categories": [
+        "eess.IV",
+        "cs.CV"
+      ],
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.38112",
+      "pdf_url": "https://arxiv.org/pdf/2611.38112",
+      "relevance_score": 15,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "physiological signal",
+        "cardiac",
+        "motion estimation"
+      ]
+    },
+    {
+      "id": "2611.36855",
+      "title": "Learning All-in-One Face Analysis Model from Unlabeled Video",
+      "abstract": "In this paper, we present an all-in-one facial analysis model called AIO-Face. Our model is designed to learn robust representations from unlabeled facial videos, which can be utilized for various downstream tasks such as facial landmark detection, face recognition, and facial action unit detection. The proposed method consists of three components: a feature disentanglement module, a target generation module, and a cycle-consistency regularization module. The feature disentanglement module, formed by two encoders, is able to distinguish between instance-specific features and instance-irrelevant features presented in the input facial videos. Subsequently, the target generation module produces new facial images through strategic feature combinations. To make our unsupervised learning approach more efficient, we incorporate cycle-consistency regularization. This component constrains the model to disentangle two distinct facial representations and provides additional supervision during model training. We conducted extensive experiments on various datasets for face alignment, face recognition, and facial action unit detection. The results show that our approach outperforms the evaluated unsupervised learning baselines and is comparable to some supervised approaches. Furthermore, we also evaluate the model's performance in face reenactments, where it surpassed several leading systems.",
+      "authors": [
+        "Yuyang Sha",
+        "Pengbo Liu",
+        "Gang Luo",
+        "Ting Liu"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-11-27",
+      "url": "https://arxiv.org/abs/2611.36855",
+      "pdf_url": "https://arxiv.org/pdf/2611.36855",
+      "relevance_score": 15,
+      "relevance_tier": "medium",
+      "matched_keywords": [
+        "facial video",
+        "face recognition",
+        "action unit",
+        "facial action"
+      ]
+    }
+  ]
+}
