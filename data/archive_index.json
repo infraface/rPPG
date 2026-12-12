@@ -1,6 +1,11 @@
 {
   "weeks": [
     {
+      "week_end": "2026-12-12",
+      "week_start": "2026-12-05",
+      "paper_count": 2
+    },
+    {
       "week_end": "2026-12-04",
       "week_start": "2026-11-27",
       "paper_count": 3

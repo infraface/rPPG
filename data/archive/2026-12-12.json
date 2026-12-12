@@ -1,0 +1,71 @@
+{
+  "week_start": "2026-12-05",
+  "week_end": "2026-12-12",
+  "updated_at": "2026-12-12T00:52:21.114396Z",
+  "paper_count": 2,
+  "papers": [
+    {
+      "id": "2612.15102",
+      "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
+      "abstract": "We present W3-PPG, a multimodal wearable-sensor dataset collected from 48 healthy subjects to support the development and evaluation of methods for physiological signal processing, activity recognition, and wearable sensing. The dataset comprises synchronized recordings from three wearable (prototype, consumer, research-grade) devices equipped with photoplethysmography (PPG) and inertial sensors, with two devices placed on the forearm and one on the earlobe. In addition to the sensor recordings, comprehensive demographic and biometric information was collected, including age, sex, skin phototype, height, weight, arm length, forearm circumference, and other anthropometric characteristics. All recordings from the different devices were temporally synchronized, enabling the joint analysis of physiological and inertial signals across body locations. Participants performed a series of standardized activities representative of common daily-life movements, including sitting, standing, walking, drinking, writing on a laptop, using a telephone, and postural transitions, which were temporally annotated to provide precise activity-level information. The resulting dataset provides a multimodal resource for investigating motion-related artefacts in PPG signals and developing artefact-removal methods, evaluating PPG-based heart-rate estimation under different movement conditions, and assessing the influence of skin phototype and anthropometric characteristics on sensing performance. Furthermore, the simultaneous acquisition from multiple wearable devices and body locations enables comparative analysis of signal quality and device performance.",
+      "authors": [
+        "Sofia Escobar Londono",
+        "Danna Valentina Barrientos Garcia",
+        "Irene Rechichi",
+        "Gianluca Amprimo",
+        "Gabriella Olmo",
+        "Luigi Borzì"
+      ],
+      "categories": [
+        "cs.AI",
+        "cs.ET"
+      ],
+      "date": "2026-12-09",
+      "url": "https://arxiv.org/abs/2612.15102",
+      "pdf_url": "https://arxiv.org/pdf/2612.15102",
+      "relevance_score": 24,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "photoplethysmography",
+        "ppg",
+        "physiological signal",
+        "wearable",
+        "signal processing"
+      ]
+    },
+    {
+      "id": "2612.10144",
+      "title": "LiveCPR: A Benchmark and a Runtime Verifier for Time-Critical Proactive Mistake Correction",
+      "abstract": "Survival after cardiac arrest depends, in part, on how well cardiopulmonary resuscitation (CPR) is performed, so rescuers are trained by instructors who correct their mistakes on the spot. Video-language models increasingly speak unprompted and could take this role, yet no benchmark measures whether a reminder they give is warranted. We present LiveCPR, a benchmark for proactive mistake correction in CPR, where guidelines specify what is correct, how critical each step is, and how long a deviation remains correctable. It counts a reminder as correct only while the mistake it names is visible, unfixed, and still correctable. We record 12.4 hours of video in hospital courses (84 sessions, 37 rescuers, with live corrections and score sheets) and annotate them under one rubric together with Ego-Exo4D and public videos that include real emergencies. On LiveCPR, twelve multimodal large language models (MLLMs) reach a precision of at most 4.9%, and ten streaming video LLMs detect at most 11% of the mistakes. We further introduce Monitor, a training-free runtime verifier that decides when to speak by verifying the rubric online. It compiles each rubric item into a temporal-logic program with its own timing, runs it online over measured motion and the answers of a frozen MLLM, and names the most critical violation first. Monitor achieves the best precision, recall, and average precision on LiveCPR. It triples the median precision of the MLLMs it queries, doubles their recall on critical mistakes, and raises the precision and recall of all ten streaming models. Timely correction nonetheless remains an open challenge, since seven in ten critical mistakes still go undetected at the median; LiveCPR makes progress measurable. The hospital recordings, all annotations, and code are publicly available at https://github.com/Kratos-Wen/LiveCPR.",
+      "authors": [
+        "Di Wen",
+        "Jia Fu",
+        "Sike Xiang",
+        "Wenhao Guo",
+        "Junwei Zheng",
+        "Yufan Chen",
+        "Ruiping Liu",
+        "Chengzhi Wu",
+        "Fei Teng",
+        "Ziwen Qu",
+        "Rijun Liao",
+        "Amir Atapour-Abarghouei",
+        "Danda Pani Paudel",
+        "Kailun Yang",
+        "Kunyu Peng"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-12-07",
+      "url": "https://arxiv.org/abs/2612.10144",
+      "pdf_url": "https://arxiv.org/pdf/2612.10144",
+      "relevance_score": 12,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "cardiac",
+        "cardiopulmonary"
+      ]
+    }
+  ]
+}
