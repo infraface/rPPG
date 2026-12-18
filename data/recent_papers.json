@@ -1,8 +1,13 @@
 {
-  "updated_at": "2026-12-12T00:52:21.119194Z",
+  "updated_at": "2026-12-18T14:27:58.496999Z",
   "window_days": 90,
-  "paper_count": 39,
+  "paper_count": 38,
   "weeks": [
+    {
+      "week_end": "2026-12-18",
+      "week_start": "2026-12-11",
+      "paper_count": 1
+    },
     {
       "week_end": "2026-12-12",
       "week_start": "2026-12-05",
@@ -62,14 +67,38 @@
       "week_end": "2026-09-25",
       "week_start": "2026-09-18",
       "paper_count": 2
-    },
-    {
-      "week_end": "2026-09-18",
-      "week_start": "2026-09-11",
-      "paper_count": 2
     }
   ],
   "papers": [
+    {
+      "id": "2612.24164",
+      "title": "A Scalable Autoregressive Foundation Model for Versatile Cardiovascular Signal Generation",
+      "abstract": "Cardiovascular diseases account for nearly one in three deaths worldwide. Continuous monitoring of cardiac electrical activity and haemodynamics supports early detection and diagnosis. However, artefacts, interruptions, reliance on invasive sensors and limited observation windows complicate simultaneous signal acquisition. Here we introduce OmniCardio, the first autoregressive foundation model for versatile cardiovascular signal generation. By performing next-token prediction over compressed waveform tokens, we scale pretraining to 8,424 hours of recordings, from which OmniCardio learns how signals relate within each heartbeat and evolve across successive heartbeats. It unifies denoising, imputation and cross-modal translation across 33 settings, with any combination of photoplethysmography (PPG), electrocardiography (ECG) and arterial blood pressure (ABP) signals as input and each as the target. OmniCardio achieves substantially lower mean absolute errors than its diffusion-based counterpart in all 21 imputation and translation settings and than the best task-specific models after fine-tuning. It also reconstructs twelve-lead ECGs from lead II and continues waveforms within and across modalities. In independent cohorts, translating wrist PPG into ECG reduces heart rate estimation error by 79%, while ECG imputation raises atrial fibrillation detection accuracy from 62.8% to 95.0%. Given four seconds of ABP, OmniCardio forecasts mean arterial pressure over the next six seconds with a mean absolute error of 1.27 mmHg. These results establish autoregression as a scalable foundation for comprehensive cardiovascular monitoring from limited and imperfect measurements.",
+      "authors": [
+        "Zheyu Wang",
+        "Yuyang Miao",
+        "Haoran Chen",
+        "Luyun Fan",
+        "Danilo P. Mandic",
+        "Liyuan Wang"
+      ],
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "date": "2026-12-15",
+      "url": "https://arxiv.org/abs/2612.24164",
+      "pdf_url": "https://arxiv.org/pdf/2612.24164",
+      "relevance_score": 30,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "photoplethysmography",
+        "ppg",
+        "heart rate estimation",
+        "atrial fibrillation detection",
+        "cardiac"
+      ]
+    },
     {
       "id": "2612.15102",
       "title": "W3-PPG: A synchronized multimodal dataset of PPG and inertial signals from multiple wearable devices",
@@ -1104,65 +1133,6 @@
       "matched_keywords": [
         "cardiac",
         "cardiopulmonary"
-      ]
-    },
-    {
-      "id": "2609.19719",
-      "title": "SeetaPsych v1.0: An Open-source Computer Vision Toolkit for Behavior-based Psychological Measurement",
-      "abstract": "Automated visual analysis opens new avenues for behavior--based psychological measurement. Nevertheless, existing technological modules are typically scattered across task specific systems with heterogeneous interfaces and disparate deployment requirements. In this work, we present SeetaPsych v1.0, an open source, unified and extensible computer vision toolkit designed to extract psychologically relevant signals from facial images and/or face based videos. The current release encompasses four major core modules aiming at behavior--based physiological perception: unified face based emotion analysis (simultaneous facial expression recognition, facial action unit detection, and valence--arousal estimation), camera based heart rate estimation, screen point--of--gaze estimation, and scene gaze following. A suite of auxiliary preprocessing modules for human centric visual analysis is also included, comprising face detection, facial landmark detection, and head detection. These functionalities are encapsulated within a modular Pipeline/Runner architecture that automatically resolves attribute dependencies, constructs computation graphs, and support intermediate result sharing among modules. SeetaPsych provides standardized Python APIs to facilitate reproducible, large scale analyses, alongside an interactive WebUI for rapid, code--free method evaluation. Overall, SeetaPsych offers an integrated and accessible visual measurement platform for research in psychology, behavioral science, human computer interaction, and related fields.",
-      "authors": [
-        "Jiabei Zeng",
-        "Chiqin Li",
-        "Kaizhou Li",
-        "Fei Chang",
-        "Yong Li",
-        "Yuanhao Zhao",
-        "Dan Han",
-        "Wenqiang Yang",
-        "Xilin Chen",
-        "Shiguang Shan"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "date": "2026-09-17",
-      "url": "https://arxiv.org/abs/2609.19719",
-      "pdf_url": "https://arxiv.org/pdf/2609.19719",
-      "relevance_score": 18,
-      "relevance_tier": "medium",
-      "matched_keywords": [
-        "heart rate estimation",
-        "face detection",
-        "action unit",
-        "facial action",
-        "facial expression"
-      ]
-    },
-    {
-      "id": "2609.12668",
-      "title": "Beyond Ambiguous Visual Cues: Studying Physiological Disruptions and Cross-Modal Inconsistencies in Deepfake Videos",
-      "abstract": "Recent deepfake detection studies increasingly suggest remote photoplethysmography (rPPG) signals as an authenticity cue. However, existing benchmarks lack physiological ground truth, and current detectors underexplore the cross-level relationship between facial features and physiological dynamics, often relying on late fusion or rPPG features alone. In this paper, we construct high-fidelity deepfake manipulations on established real rPPG datasets (COHFACE and UBFC-rPPG) to investigate how forgeries disrupt natural physiological signals and facial behavior at the same time. Building on this analysis, we propose a bidirectional co-attention fusion detector that jointly models rPPG and facial behavior tokens. This mechanism explicitly captures the cross-level dependencies between pulse dynamics and facial motion to learn a robust, joint authenticity representation. Extensive experiments using a subject-disjoint 5-fold evaluation demonstrate the superiority of our approach. Achieving a 92.80\\% AUC on constructed datasets using face swapping and 96.78\\% AUC on motion transfer, our model outperforms both the rPPG-only single modality baseline and the best feature-level fusion methods. Furthermore, transfer-learning result of the fusion detector on Celeb-DF-v2 while keeping both feature extractors fixed achieves 91.20\\% accuracy and 86.08\\% AUC, which suggests applicability under target-domain adaptation.",
-      "authors": [
-        "Chenxi Yang",
-        "Yassine Ouzar",
-        "Larbi Boubchir"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "date": "2026-09-11",
-      "url": "https://arxiv.org/abs/2609.12668",
-      "pdf_url": "https://arxiv.org/pdf/2609.12668",
-      "relevance_score": 57,
-      "relevance_tier": "core",
-      "matched_keywords": [
-        "rppg",
-        "remote photoplethysmography",
-        "photoplethysmography",
-        "ppg",
-        "physiological signal",
-        "deepfake detection",
-        "domain adaptation"
       ]
     }
   ]
