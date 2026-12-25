@@ -1,0 +1,91 @@
+{
+  "week_start": "2026-12-18",
+  "week_end": "2026-12-25",
+  "updated_at": "2026-12-25T15:16:43.843478Z",
+  "paper_count": 3,
+  "papers": [
+    {
+      "id": "2612.38131",
+      "title": "RhythmFlow: Adaptive and Uncertainty-Aware Remote Photoplethysmography with Flow Matching",
+      "abstract": "Remote photoplethysmography (rPPG) recovers the blood volume pulse waveform from subtle colour and motion changes in facial video. Most deep methods regress a single waveform, yet many waveforms plausibly fit a given video, and the ground-truth label varies with measurement conditions, subject, and the body site where it is recorded. A single estimate is pulled toward their average and cannot provide confidence measurements. Recent generative work recovers this diversity, but it generates from hand-crafted facial summaries rather than the video itself, discarding the spatial detail that backbones operating directly on the video exploit. We present RhythmFlow, a conditional flow-matching formulation of rPPG. A periodic-sparse-attention video backbone transports a Gaussian sample to the pulse waveform, conditioned on two complementary views. The image plane preserves the periphery and motion context, while its UV space provides a pose-invariant facial representation. Since accuracy degrades under unseen capture conditions, we further propose a label-free test-time adaptation built on the equivariance of heart rate to temporal resampling. Predictions on rescaled copies of a clip must agree once mapped back, and their average becomes a pseudo-label. Repeated draws per clip also expose predictive uncertainty, which we calibrate into a per-window band whose width tracks reliability and flags failing windows. RhythmFlow sets the lowest heart-rate RMSE on four benchmarks and the lowest MAE on three, and leads cross-dataset MAE on all six transfers, where the adaptation reduces error further, by up to 35%. Sampling the flow takes a few steps, which keeps inference practical, and one step already suffices for heart rate.",
+      "authors": [
+        "Navid Hassan Zadeh",
+        "Brian MacDonald",
+        "Thi Kieu Khanh Ho",
+        "Narges Armanfard"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38131",
+      "pdf_url": "https://arxiv.org/pdf/2612.38131",
+      "relevance_score": 54,
+      "relevance_tier": "core",
+      "matched_keywords": [
+        "rppg",
+        "remote photoplethysmography",
+        "photoplethysmography",
+        "ppg",
+        "blood volume pulse",
+        "facial video"
+      ]
+    },
+    {
+      "id": "2612.37758",
+      "title": "One Signal for All: Repurposing Photoplethysmography for Disease Risk Assessment Across the Clinical Spectrum",
+      "abstract": "Photoplethysmography (PPG) is routinely and passively acquired during clinical monitoring, yet its clinical use remains largely limited to derived endpoints such as heart rate, oxygen saturation, respiratory rate, and atrial fibrillation detection. We argue that PPG morphology and its hemodynamic content carry far more physiological information than these endpoints exploit. In this study, we traverse the full spectrum of ICD coded diagnoses and pair each with concurrently recorded PPG. For acute conditions, we formulate an early warning task after three hours of observation together with prognosis status prediction; for chronic conditions, we perform classification at the patient level with strict separation by patient. A total of 63 conditions exhibit associations with PPG morphology across eight disease families: cardiovascular, respiratory, infection, renal, metabolic, neurological, gastrointestinal, and hematologic. These findings extend the potential scope of PPG beyond its conventional cardiopulmonary applications. Compared with structured electronic health record models developed within each dataset, PPG models show competitive performance across clinical tasks, with gains varying by target and metric. The improvement is not the central point. Rather, an inexpensive and continuously acquired signal carries physiological evidence across organ systems that current practice rarely examines, positioning PPG not as another predictor for one disease but as a reusable and continuously available view of systemic physiological state.",
+      "authors": [
+        "Jiaming Liu",
+        "Cheng Ding",
+        "Jian Wu",
+        "Hongxia Xu",
+        "Yingli Zuo",
+        "Daoqiang Zhang"
+      ],
+      "categories": [
+        "stat.AP",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "date": "2026-12-22",
+      "url": "https://arxiv.org/abs/2612.37758",
+      "pdf_url": "https://arxiv.org/pdf/2612.37758",
+      "relevance_score": 30,
+      "relevance_tier": "high",
+      "matched_keywords": [
+        "photoplethysmography",
+        "ppg",
+        "respiratory rate",
+        "atrial fibrillation detection",
+        "cardiopulmonary"
+      ]
+    },
+    {
+      "id": "2612.40909",
+      "title": "CardioPEGM: Motion-Aware Masked Pretraining and Phase-Event Gated Memory for Echocardiographic Video Segmentation VIDEO SEGMENTATION",
+      "abstract": "Echocardiographic video segmentation is essential for cardiac functional assessment but remains challenging under degraded image quality and limited temporal supervision. Cardiac deformation requires timely adaptation to changing anatomy, whereas speckle noise and boundary dropout can make current observations unreliable. This creates a tension between retaining useful historical information and incorporating new anatomical evidence. We propose CardioPEGM, a framework that couples deformation-sensitive representation learning with event-guided recurrent memory. The Echocardiographic Contrastive Temporal Masked Autoencoder (ECTMAE) pretrains a frame-wise 2D encoder through motion-aware tube masking guided by end-diastolic (ED) and end-systolic (ES) frame differences, masked reconstruction, and forward--reverse temporal contrastive learning. Phase-Event Gated Memory (PEGM) then extracts positive and negative feature-change events from normalized adjacent-frame representations to guide selective memory writing. The spatial distribution of these events reweights the contribution of object-aware features, while their aggregate response regulates the input gate of a stabilized mLSTM matrix memory. Together, these components connect local temporal changes with the spatial contribution and overall strength of memory updates, integrating current evidence with historical representations without requiring dense motion estimation. CardioPEGM achieves 94.76\\% Dice and 2.94\\,mm HD95 on CAMUS, and 93.48\\% Dice and 2.77\\,pixel HD95 on EchoNet-Dynamic.",
+      "authors": [
+        "Xiyuan Wang",
+        "Xinran Chen",
+        "Junkai Liu",
+        "Hang Yang",
+        "Chuan chen",
+        "Feng Yin"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "date": "2026-12-24",
+      "url": "https://arxiv.org/abs/2612.40909",
+      "pdf_url": "https://arxiv.org/pdf/2612.40909",
+      "relevance_score": 12,
+      "relevance_tier": "medium",
+      "matched_keywords": [
+        "cardiac",
+        "motion estimation",
+        "contrastive learning"
+      ]
+    }
+  ]
+}
